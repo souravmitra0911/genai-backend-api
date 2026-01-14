@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+ollama
+langchain-community
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
